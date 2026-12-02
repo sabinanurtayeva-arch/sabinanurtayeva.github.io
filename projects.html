@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Sabina Nurtayeva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Sabina <span>Nurtayeva</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h1>Course Projects</h1>
+      <p>Here are two data analysis assignments I completed in GEN1203 Business Computer and AI Applications.</p>
+
+      <!-- Project 1 -->
+      <div class="project-block">
+        <h2>Classwork 2.1: Cleaning a Messy Data Table</h2>
+        <img src="images/project1.png" alt="Screenshot of Classwork 2.1 cleaned Excel data table" class="project-img">
+        <p>
+          In this assignment, I wanted to transform a raw, unformatted dataset of 24 orders into a clean and reliable table suitable for accurate financial analysis. I cleaned and standardized the data using Excel functions like <code>TRIM</code>, <code>UPPER</code>, <code>PROPER</code>, and <code>VALUE</code>, converted dates to ISO format, calculated line totals using relative and absolute cell references (<code>$H$2</code> for the 12% VAT rate), and applied <code>SUM</code>, <code>AVERAGE</code>, <code>COUNT</code>, <code>MIN</code>, and <code>MAX</code>. As a result, I fixed text inconsistencies and formatting errors across all records and determined that the total revenue was 1,033,050 KZT (1,157,016 KZT including VAT), with an average order value of 43,044 KZT.
+        </p>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-block">
+        <h2>Classwork 2.2: Sorting &amp; Filtering (Finding Answers Without Writing New Formulas)</h2>
+        <img src="images/project2.png" alt="Screenshot of Classwork 2.2 Excel sorting and filtering" class="project-img">
+        <p>
+          In this assignment, I aimed to quickly answer specific business questions about product performance, order volumes, and customer spending without writing new formulas. I applied multi-level sorting (by Category and Line Total), AutoFilter rules (such as top 5 orders and custom number filters over 40,000), and Excel's <code>SUBTOTAL</code> function to dynamically analyze visible rows. Through this approach, I found that COF-004 was the highest-value order at 93,600 KZT, 7 orders exceeded 40,000 KZT for a combined subtotal of 509,750 KZT, and the top 5 orders generated 408,950 KZT.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sabina Nurtayeva</p>
+  </footer>
+
+</body>
+</html>
